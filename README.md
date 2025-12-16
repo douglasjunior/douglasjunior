@@ -22,6 +22,7 @@ Currently, I hold the position of Staff Software Development Engineer at DB1, wh
 [![React Native Pdf Renderer](https://github-readme-stats.vercel.app/api/pin/?username=douglasjunior&repo=react-native-pdf-renderer&theme=darcula)](https://github.com/douglasjunior/react-native-pdf-renderer)
 [![React Native Gradient Shimmer](https://github-readme-stats.vercel.app/api/pin/?username=douglasjunior&repo=react-native-gradient-shimmer&theme=darcula)](https://github.com/douglasjunior/react-native-gradient-shimmer)
 [![React Native App Lifecycle](https://github-readme-stats.vercel.app/api/pin/?username=douglasjunior&repo=react-native-applifecycle&theme=darcula)](https://github.com/douglasjunior/react-native-applifecycle)
+[![React Native Zoom Anything](https://github-readme-stats.vercel.app/api/pin/?username=douglasjunior&repo=react-native-zoom-anything&theme=darcula)](https://github.com/douglasjunior/react-native-zoom-anything)
 
 ## React JS
 
