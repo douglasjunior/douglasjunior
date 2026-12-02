@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="46" viewBox="0 0 178 46">
+<style>
+.t{font:600 15px ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#e9ebfa}
+.s{fill:none;stroke:url(#g);stroke-width:1.5;stroke-dasharray:5 7;animation:d 3s linear infinite}
+@keyframes d{to{stroke-dashoffset:-48}}
+.a{animation:n 2.4s ease-in-out infinite}
+@keyframes n{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#3fd0ff"/></linearGradient></defs>
+<rect x=".5" y=".5" width="177" height="45" rx="22.5" fill="#12142e" fill-opacity=".9" stroke="#96a0ff" stroke-opacity=".28"/>
+<rect class="s" x="2.5" y="2.5" width="173" height="41" rx="20.5"/>
+<g transform="translate(20,11) scale(.92)" fill="none"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" fill="#0a66c2"/></g>
+<text class="t" x="52" y="28.5">LinkedIn</text>
+<path class="a" d="M144 29l8-8M145 21h7v7" fill="none" stroke="#3fd0ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

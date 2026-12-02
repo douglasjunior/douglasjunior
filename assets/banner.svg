@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+  <title id="t">Douglas Nassif</title>
+  <desc id="d">Software Engineer and Open-Source Maintainer — douglasjunior.work</desc>
+  <style>
+    /* Tokens do douglasjunior.work (layouts/style.css) */
+    .greet{font:600 13px ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.22em;fill:#3fd0ff}
+    .name{font:800 62px ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;letter-spacing:-2.2px;fill:url(#title)}
+    .role{font:500 21px ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#9ba1c7}
+    .url{font:500 14px ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;fill:#838ab2;letter-spacing:.04em}
+    .tw{animation:tw 3.6s ease-in-out infinite}
+    .tw:nth-child(3n){animation-delay:-1.2s;animation-duration:4.4s}
+    .tw:nth-child(3n+1){animation-delay:-2.4s;animation-duration:3s}
+    @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+    .o1{animation:fl 10s ease-in-out infinite}
+    .o2{animation:fl 13s ease-in-out infinite reverse}
+    @keyframes fl{0%,100%{transform:translate(0,0)}50%{transform:translate(26px,-16px)}}
+    .shoot{opacity:0;animation:sh 7s ease-in infinite 1.5s}
+    @keyframes sh{0%{opacity:0;transform:translate(0,0)}4%{opacity:1}14%{opacity:0;transform:translate(-260px,150px)}100%{opacity:0;transform:translate(-260px,150px)}}
+    .star{transform-box:fill-box;transform-origin:center;animation:pulse 3.2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.14) rotate(8deg)}}
+    .in{opacity:0;animation:in .9s cubic-bezier(.2,.7,.2,1) forwards}
+    .d1{animation-delay:.05s}.d2{animation-delay:.2s}.d3{animation-delay:.35s}.d4{animation-delay:.5s}
+    @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .bar{stroke-dasharray:900;stroke-dashoffset:900;animation:bar 1.6s .4s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes bar{to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.in{opacity:1}.bar{stroke-dashoffset:0}.shoot{opacity:0}}
+  </style>
+  <defs>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2=".2">
+      <stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#c9c2ff"/><stop offset=".65" stop-color="#7fdcff"/><stop offset="1" stop-color="#ffd56a"/>
+    </linearGradient>
+    <linearGradient id="stripe" x1="0" x2="1"><stop offset="0" stop-color="#8b7bff"/><stop offset=".5" stop-color="#3fd0ff"/><stop offset="1" stop-color="#ffd56a"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#ffd56a"/><stop offset="1" stop-color="#ff9f43"/></linearGradient>
+    <radialGradient id="v" cx="12%" cy="-8%" r=".9"><stop offset="0" stop-color="#5842d6" stop-opacity=".55"/><stop offset="1" stop-color="#5842d6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="c" cx="95%" cy="18%" r=".7"><stop offset="0" stop-color="#1882be" stop-opacity=".4"/><stop offset="1" stop-color="#1882be" stop-opacity="0"/></radialGradient>
+    <radialGradient id="p" cx="45%" cy="115%" r=".8"><stop offset="0" stop-color="#be3c78" stop-opacity=".3"/><stop offset="1" stop-color="#be3c78" stop-opacity="0"/></radialGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#ffd56a" stop-opacity=".22"/><stop offset="1" stop-color="#ffd56a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbV"><stop offset="0" stop-color="#8b7bff" stop-opacity=".45"/><stop offset="1" stop-color="#8b7bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbC"><stop offset="0" stop-color="#3fd0ff" stop-opacity=".3"/><stop offset="1" stop-color="#3fd0ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tail" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+    <radialGradient id="fade"><stop offset=".3" stop-color="#fff"/><stop offset=".85" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="gm"><rect width="900" height="320" fill="url(#fade)" transform="translate(0,0)"/><ellipse cx="450" cy="160" rx="450" ry="200" fill="url(#fade)"/></mask>
+    <clipPath id="clip"><rect width="900" height="320" rx="26"/></clipPath>
+    <path id="s" d="M12 2.2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.8l1.4-6.8L2.2 9.3l6.9-.8L12 2.2z"/>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="900" height="320" fill="#04050d"/>
+    <rect width="900" height="320" fill="url(#v)"/><rect width="900" height="320" fill="url(#c)"/><rect width="900" height="320" fill="url(#p)"/>
+    <rect width="900" height="320" fill="url(#grid)" mask="url(#gm)"/>
+    <circle class="o1" cx="780" cy="70" r="200" fill="url(#orbV)"/>
+    <circle class="o2" cx="680" cy="290" r="170" fill="url(#orbC)"/>
+    <g fill="#e9ebfa">
+      <circle class="tw" cx="520" cy="42" r="1.4"/><circle class="tw" cx="610" cy="96" r="1"/><circle class="tw" cx="702" cy="30" r="1.6"/>
+      <circle class="tw" cx="790" cy="140" r="1.2"/><circle class="tw" cx="850" cy="60" r="1"/><circle class="tw" cx="560" cy="170" r="1.1"/>
+      <circle class="tw" cx="660" cy="210" r="1.5"/><circle class="tw" cx="830" cy="230" r="1.2"/><circle class="tw" cx="740" cy="272" r="1"/>
+      <circle class="tw" cx="470" cy="270" r="1.2"/><circle class="tw" cx="880" cy="110" r="1.3"/><circle class="tw" cx="590" cy="300" r="1"/>
+    </g>
+    <g transform="translate(840,30)"><g class="shoot"><line x1="0" y1="0" x2="60" y2="-34" stroke="url(#tail)" stroke-width="2" stroke-linecap="round" transform="rotate(180)"/><circle r="2.4" fill="#fff"/></g></g>
+
+    <!-- hero star, same icon as the site -->
+    <g transform="translate(700,86) scale(6)"><g class="in d4"><g class="star"><use href="#s" fill="url(#gold)"/></g></g></g>
+    <circle cx="772" cy="158" r="120" fill="url(#halo)"/>
+
+    <g transform="translate(58,0)">
+      <text class="greet in d1" y="82">HELLO, I'M</text>
+      <text class="name in d2" y="152">Douglas Nassif</text>
+      <text class="role in d3" y="196">Software Engineer &amp; Open-Source Maintainer</text>
+      <g transform="translate(0,246)"><g class="in d4">
+        <rect x="-4" y="-22" width="212" height="38" rx="19" fill="#12142e" fill-opacity=".78" stroke="#96a0ff" stroke-opacity=".28"/>
+        <circle cx="16" cy="-3" r="3.5" fill="#3fd0ff"><animate attributeName="opacity" values="1;.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
+        <text class="url" x="30" y="2">douglasjunior.work</text>
+      </g></g>
+    </g>
+    <line class="bar" x1="0" y1="318.5" x2="900" y2="318.5" stroke="url(#stripe)" stroke-width="3"/>
+  </g>
+  <rect x=".5" y=".5" width="899" height="319" rx="25.5" fill="none" stroke="#96a0ff" stroke-opacity=".16"/>
+</svg>
